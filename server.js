@@ -1,4 +1,4 @@
-// server.js
+
 const express = require('express');
 const axios = require('axios');
 
@@ -6,9 +6,9 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // Hardcode your tokens here
-const API_TOKEN_1 = 'YOUR_TOKEN_HERE'; // First API token (147.135.212.197/crapi/s1t/viewstats)
-const API_TOKEN_2 = 'YOUR_TOKEN_HERE'; // Second API token (137.74.1.203/zonecr/reseller/mdr.php)
-const API_TOKEN_3 = 'YOUR_TOKEN_HERE'; // Third API token (147.135.212.197/crapi/st/viewstats)
+const API_TOKEN_1 = 'R1BTQzRSQl93cpl-QW2USn-UUkSCcW9mg4x4WlV0bYBrkHd0clSY'; // First API token (147.135.212.197/crapi/s1t/viewstats)
+const API_TOKEN_2 = 'QlZRR0JXfkJCTlI='; // Second API token (137.74.1.203/zonecr/reseller/mdr.php)
+const API_TOKEN_3 = 'SVFTQTRSQmpHhFhGdpaUYomTZnZmZWRIXoeFRYhvlYVSj42GaWqI'; // Third API token (147.135.212.197/crapi/st/viewstats)
 
 app.use(express.json());
 
